@@ -5,7 +5,7 @@ The central hub for Python code and execution. An interactive, full-suite Python
 ---  --- ---
 ---
 ## ✨ Features
-
+---
 - **💬 PyLab AI Chatbot**: Specialized assistant providing clean Python 3 code, explanations, and best practices.
 - **▶️ Live Python Execution Sandbox**: Write or edit Python code live in your browser and execute it safely to view terminal output.
 - **🐛 Python Code & Error Debugger**: Paste broken code or error tracebacks to get instant root cause explanations and fixes.
