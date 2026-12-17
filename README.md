@@ -5,7 +5,7 @@ The central hub for Python code and execution. An interactive, full-suite Python
 ---  --- --- ---
 --- --- --- --- ---
 --- --- --- --- ---
----
+--- ---
 ## ✨ Features
 ---
 - **💬 PyLab AI Chatbot**: Specialized assistant providing clean Python 3 code, explanations, and best practices.
